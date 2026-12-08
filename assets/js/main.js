@@ -107,6 +107,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   var w=document.getElementById(b.getAttribute('data-ha-toggle'));if(!w)return;var open=w.hasAttribute('hidden');
   if(open){w.removeAttribute('hidden');var f=w.querySelector('iframe[data-src]');if(f&&!f.getAttribute('src')){f.setAttribute('src',f.getAttribute('data-src'))}
     setTimeout(function(){try{w.scrollIntoView({behavior:'smooth',block:'nearest'})}catch(e){}},150)}
+  else if(w.id==='haTicketWrap'){open=true;try{var y=w.getBoundingClientRect().top+window.scrollY-110;window.scrollTo({top:y,behavior:'smooth'})}catch(e){}}
   else w.setAttribute('hidden','');
   b.setAttribute('aria-expanded',open?'true':'false')})})})();
 /* Carte : affichage automatique si les cookies ont été acceptés */
